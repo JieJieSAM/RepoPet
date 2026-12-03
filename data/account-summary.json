@@ -1,12 +1,12 @@
 {
   "owner": "JieJieSAM",
-  "generatedAt": "2026-12-01T21:02:09.909Z",
+  "generatedAt": "2026-12-03T02:15:24.648Z",
   "totalReposScanned": 4,
   "metrics": {
     "averageStats": {
       "health": 45,
-      "mood": 23.5,
-      "growth": 24.5,
+      "mood": 18.25,
+      "growth": 18.25,
       "chaos": 12
     },
     "activeReposCount": 1,
@@ -17,17 +17,17 @@
     "recentActivityConcentration": 1
   },
   "styleDistribution": {
-    "卷王型": 1,
+    "卷王型": 0,
     "养老型": 0,
     "修补型": 0,
     "冬眠型": 3,
-    "稳定型": 0
+    "稳定型": 1
   },
   "rankings": {
     "mostActive": {
       "name": "RepoPet",
       "fullName": "JieJieSAM/RepoPet",
-      "score": 82.85
+      "score": 65.15
     },
     "healthiest": {
       "name": "RepoPet",
@@ -47,7 +47,7 @@
     "highestGrowth": {
       "name": "RepoPet",
       "fullName": "JieJieSAM/RepoPet",
-      "score": 109.5
+      "score": 84.5
     }
   },
   "persona": {
@@ -64,16 +64,16 @@
       "fullName": "JieJieSAM/RepoPet",
       "language": "TypeScript",
       "species": "neon_slime",
-      "styleTag": "卷王型",
+      "styleTag": "稳定型",
       "stats": {
         "health": 84,
-        "mood": 82,
-        "growth": 80,
+        "mood": 61,
+        "growth": 55,
         "chaos": 6
       },
-      "stage": "final",
-      "expression": "proud",
-      "statusLine": "Stable build, good mood, still hungry for PRs.",
+      "stage": "teen",
+      "expression": "happy",
+      "statusLine": "Steady commits keep my pixels sparkling.",
       "commitsLast30d": 59,
       "daysSinceLastCommit": 0,
       "workflowSuccessRate30d": 100
