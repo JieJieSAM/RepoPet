@@ -1,17 +1,17 @@
 {
   "owner": "JieJieSAM",
-  "generatedAt": "2026-12-04T04:16:22.765Z",
+  "generatedAt": "2026-12-05T11:57:06.033Z",
   "totalReposScanned": 4,
   "metrics": {
     "averageStats": {
       "health": 45,
-      "mood": 19,
-      "growth": 18.75,
+      "mood": 19.5,
+      "growth": 19,
       "chaos": 12
     },
     "activeReposCount": 1,
     "dormantReposCount": 3,
-    "activitySpread": 25.55,
+    "activitySpread": 24.68,
     "bugfixCommitRatio": 0,
     "workflowStability": 25,
     "recentActivityConcentration": 1
@@ -27,7 +27,7 @@
     "mostActive": {
       "name": "RepoPet",
       "fullName": "JieJieSAM/RepoPet",
-      "score": 65.45
+      "score": 62.85
     },
     "healthiest": {
       "name": "RepoPet",
@@ -67,14 +67,14 @@
       "styleTag": "稳定型",
       "stats": {
         "health": 84,
-        "mood": 64,
-        "growth": 57,
+        "mood": 66,
+        "growth": 58,
         "chaos": 6
       },
       "stage": "teen",
       "expression": "happy",
       "statusLine": "Steady commits keep my pixels sparkling.",
-      "commitsLast30d": 59,
+      "commitsLast30d": 57,
       "daysSinceLastCommit": 0,
       "workflowSuccessRate30d": 100
     },
