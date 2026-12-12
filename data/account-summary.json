@@ -1,12 +1,12 @@
 {
   "owner": "JieJieSAM",
-  "generatedAt": "2026-12-11T19:32:36.376Z",
+  "generatedAt": "2026-12-12T18:11:43.649Z",
   "totalReposScanned": 4,
   "metrics": {
     "averageStats": {
       "health": 45,
       "mood": 23.5,
-      "growth": 21.25,
+      "growth": 21.75,
       "chaos": 12
     },
     "activeReposCount": 1,
@@ -27,7 +27,7 @@
     "mostActive": {
       "name": "RepoPet",
       "fullName": "JieJieSAM/RepoPet",
-      "score": 65.55
+      "score": 65.85
     },
     "healthiest": {
       "name": "RepoPet",
@@ -47,7 +47,7 @@
     "highestGrowth": {
       "name": "RepoPet",
       "fullName": "JieJieSAM/RepoPet",
-      "score": 95.5
+      "score": 97.5
     }
   },
   "persona": {
@@ -68,7 +68,7 @@
       "stats": {
         "health": 84,
         "mood": 82,
-        "growth": 67,
+        "growth": 69,
         "chaos": 6
       },
       "stage": "teen",
